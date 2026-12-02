@@ -26,3 +26,4 @@ function getChatHealth(req, res) {
 }
 
 module.exports = { getChatHealth };
+

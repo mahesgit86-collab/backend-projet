@@ -6,3 +6,4 @@ const router = express.Router();
 router.get("/health", getChatHealth);
 
 module.exports = router;
+
